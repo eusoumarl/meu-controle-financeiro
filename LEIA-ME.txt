@@ -1,0 +1,34 @@
+MEU CONTROLE FINANCEIRO — VERSÃO LOCAL PARA IPHONE
+
+COMO FUNCIONA
+- Não exige cadastro, login ou conta em serviço de nuvem.
+- Os lançamentos ficam armazenados localmente no navegador/aparelho.
+- Depois de instalado e carregado, o aplicativo pode abrir sem internet.
+- Permite registrar e excluir despesas, consultar o mês, ver o histórico e exportar CSV.
+- Inclui backup completo em JSON e restauração desse backup.
+
+IMPORTANTE SOBRE SEUS DADOS
+Esta versão não sincroniza os dados entre aparelhos. Se você trocar de iPhone, limpar os dados do Safari ou perder os dados do navegador, os lançamentos podem ser apagados. Use “Baixar backup completo” regularmente e guarde o arquivo em um local seguro. Para trocar de aparelho, instale o app no novo aparelho e use “Restaurar backup”.
+
+PUBLICAÇÃO E INSTALAÇÃO NO IPHONE
+Para instalar como aplicativo na Tela de Início, os arquivos precisam estar publicados em um endereço HTTPS. Isso não significa que os dados serão enviados para a nuvem: o endereço serve apenas para entregar os arquivos do aplicativo. Os lançamentos continuam salvos localmente no aparelho.
+1. Publique o conteúdo desta pasta em uma hospedagem estática HTTPS, como Cloudflare Pages, Netlify ou Vercel.
+2. No iPhone, abra o endereço publicado no Safari.
+3. Toque em Compartilhar e escolha “Adicionar à Tela de Início”.
+4. Abra o ícone criado na Tela de Início.
+
+DADOS FINANCEIROS DE REFERÊNCIA
+O app exibe os valores de salário e benefícios informados anteriormente. Eles são apenas referências visuais e não são somados às despesas nem atualizados automaticamente.
+
+LIMITAÇÕES ATUAIS
+- O aplicativo não acessa automaticamente bancos ou cartões. Os gastos precisam ser lançados manualmente.
+- O resumo do cartão considera os lançamentos por mês-calendário. Ainda não calcula a fatura real pelo ciclo de fechamento. O fechamento no dia 2 e o vencimento no dia 9 aparecem como referência.
+- O histórico e o CSV mostram os lançamentos do mês selecionado. O backup JSON guarda todos os lançamentos.
+- Os valores de salário e benefícios ainda são referências fixas na interface.
+
+PRÓXIMAS MELHORIAS POSSÍVEIS
+- Edição de lançamentos.
+- Configuração editável de salário e benefícios.
+- Despesas fixas e controle das parcelas restantes do médico.
+- Apuração da fatura pelo ciclo correto do cartão.
+- Painel anual e gráficos.
