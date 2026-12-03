@@ -1,0 +1,38 @@
+MEU CONTROLE FINANCEIRO — VERSÃO LOCAL COMPLETA
+
+O QUE ESTA VERSÃO FAZ
+- Guarda os dados localmente no navegador do iPhone. Não usa login, Supabase ou sincronização.
+- Permite registrar, editar e excluir despesas.
+- Controla salário líquido e benefícios separadamente, com valores editáveis.
+- Mostra uma estimativa do saldo do salário após compromissos registrados.
+- Calcula o cartão por ciclo estimado: fechamento e vencimento configuráveis.
+- Permite lançar compras parceladas no cartão, distribuindo o valor em parcelas mensais.
+- Permite cadastrar despesas fixas e lançá-las uma vez por mês, evitando duplicidade.
+- Inclui resumo por categoria, evolução dos últimos seis meses e visão de parcelas futuras.
+- Permite exportar CSV e fazer backup/restauração JSON.
+
+DADOS INICIAIS
+- Salário líquido: R$ 2.103,02, recebimento dia 30.
+- Auxílio-alimentação: R$ 750,84.
+- Auxílio-refeição: R$ 594,32.
+- Auxílio-transporte: R$ 318,92.
+- Cartão: fechamento dia 2 e vencimento dia 9.
+- Despesas fixas iniciais: telefone R$ 61,00; energia R$ 240,00; internet R$ 109,99; seguro do carro R$ 195,00; médico R$ 409,90 com 9 parcelas restantes.
+- A origem e a forma de pagamento das despesas fixas foram deixadas como “A definir”, pois não estavam confirmadas. Edite esses dados antes de lançar as contas fixas.
+
+IMPORTANTE SOBRE O CARTÃO
+O cálculo usa uma regra estimada: compras depois do dia de fechamento entram na fatura do mês seguinte; compras no próprio dia do fechamento são consideradas na fatura do mês corrente. A administradora pode aplicar regra diferente, inclusive em compras feitas no dia do fechamento. Confira sempre a fatura oficial do banco. O app não acessa automaticamente bancos ou cartões.
+
+IMPORTANTE SOBRE O SALDO
+O “saldo estimado” subtrai do salário as despesas registradas com origem “Salário” e pagamento diferente de cartão de crédito, além da fatura estimada com vencimento no mês selecionado. Não é saldo bancário em tempo real e depende de registrar todas as despesas e classificar corretamente a origem e o pagamento. Os benefícios são acompanhados separadamente.
+
+DESPESAS FIXAS E PARCELAS
+As despesas fixas não são lançadas automaticamente. Escolha “Lançar despesas fixas deste mês” uma vez por mês. O app evita lançar a mesma despesa fixa duas vezes no mesmo mês. O item médico começa com 9 parcelas restantes; cada lançamento mensal reduz esse contador.
+
+PUBLICAÇÃO E ATUALIZAÇÃO NO GITHUB PAGES
+1. Envie os arquivos desta pasta para a raiz do repositório GitHub, substituindo os arquivos antigos.
+2. Aguarde o GitHub Pages publicar a atualização.
+3. No iPhone, abra o app instalado e atualize a página. Se a versão antiga continuar aparecendo, feche o app por completo e abra novamente. O service worker foi atualizado para limpar o cache anterior.
+
+BACKUP
+Faça backup periodicamente em “Dados” > “Baixar backup completo”. Guarde o JSON em Arquivos/iCloud Drive ou outro local seguro. Para recuperar, use “Restaurar backup”. O GitHub hospeda apenas os arquivos do aplicativo, não os lançamentos financeiros.
