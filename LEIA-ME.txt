@@ -1,0 +1,35 @@
+MEU CONTROLE FINANCEIRO — VERSÃO LOCAL COM AJUSTES
+
+O aplicativo guarda os dados localmente no navegador do iPhone. Não usa login, Supabase ou sincronização na nuvem.
+
+ALTERAÇÕES DESTA VERSÃO
+- Categorias adicionais: Refeição, Mercado, Luz, Água, Telefone e Internet.
+- Nos cartões de recursos, o valor gasto aparece em destaque e o valor total do recurso aparece em tamanho menor.
+- Cartão de crédito: campo separado para a melhor data de compra, além do fechamento e vencimento. O padrão inicial é dia 3, considerando fechamento no dia 2; pode ser alterado em Dados.
+- Botão para ocultar ou mostrar o valor do salário no painel e no cartão de recursos.
+- Despesas fixas com mês inicial e duração definida (3, 6, 10, 12, 18, 24, 36 ou 48 meses) ou sem prazo. O app calcula o total previsto a partir do valor mensal.
+- Cada despesa fixa pode ser marcada individualmente como paga. Ao marcar, o app cria um lançamento no histórico daquele mês e evita duplicidade. É possível desfazer a marcação.
+- As despesas fixas ainda não pagas aparecem como compromissos previstos quando a origem do dinheiro estiver definida como Salário.
+
+DADOS FINANCEIROS INICIAIS
+- Salário líquido: R$ 2.103,02, recebimento dia 30.
+- Auxílio-alimentação: R$ 750,84.
+- Auxílio-refeição: R$ 594,32.
+- Auxílio-transporte: R$ 318,92.
+- Cartão: melhor data para compra dia 3, fechamento dia 2 e vencimento dia 9.
+- Despesas fixas iniciais: telefone R$ 61,00; energia R$ 240,00; internet R$ 109,99; seguro do carro R$ 195,00; médico R$ 409,90 com 9 parcelas restantes.
+- A origem e a forma de pagamento das despesas fixas iniciais foram deixadas como “A definir”. Defina esses dados ao cadastrar novas despesas ou antes de marcar as contas como pagas.
+
+IMPORTANTE SOBRE O CARTÃO
+A melhor data para compra é uma referência editável, separada dos dias de fechamento e vencimento. O cálculo estimado da fatura usa a data da compra e o fechamento. A administradora pode aplicar regras próprias; confira sempre a fatura oficial do banco. O app não acessa automaticamente bancos ou cartões.
+
+ARMAZENAMENTO E BACKUP
+Os lançamentos permanecem no armazenamento local do navegador. Faça backup periodicamente em Dados > Baixar backup completo. A restauração substitui os dados atuais. Oculte o salário quando quiser evitar que o valor apareça na tela; isso não altera os dados salvos.
+
+ATUALIZAÇÃO NO GITHUB PAGES
+1. Extraia o ZIP.
+2. Envie os arquivos e pastas que estão dentro de meu_controle_financeiro para a raiz do repositório, substituindo os arquivos antigos.
+3. Clique em Commit changes e aguarde o GitHub Pages publicar.
+4. No iPhone, feche o app completamente e abra novamente. O cache foi atualizado para a versão 6.
+
+O GitHub hospeda apenas os arquivos do aplicativo, não os lançamentos financeiros.
