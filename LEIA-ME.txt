@@ -1,0 +1,89 @@
+MEU CONTROLE FINANCEIRO — VERSÃO LOCAL COM AJUSTES
+
+O aplicativo guarda os dados localmente no navegador do iPhone. Não usa login, Supabase ou sincronização na nuvem.
+
+ALTERAÇÕES DESTA VERSÃO
+- Categorias adicionais: Refeição, Mercado, Luz, Água, Telefone e Internet.
+- Nos cartões de recursos, o valor gasto aparece em destaque e o valor total do recurso aparece em tamanho menor.
+- Cartão de crédito: campo separado para a melhor data de compra, além do fechamento e vencimento. O padrão inicial é dia 3, considerando fechamento no dia 2; pode ser alterado em Dados.
+- Botão para ocultar ou mostrar o valor do salário no painel e no cartão de recursos.
+- Despesas fixas com mês inicial e duração definida (3, 6, 10, 12, 18, 24, 36 ou 48 meses) ou sem prazo. O app calcula o total previsto a partir do valor mensal.
+- Cada despesa fixa pode ser marcada individualmente como paga. Ao marcar, o app cria um lançamento no histórico daquele mês e evita duplicidade. É possível desfazer a marcação.
+- As despesas fixas ainda não pagas aparecem como compromissos previstos quando a origem do dinheiro estiver definida como Salário.
+
+DADOS FINANCEIROS INICIAIS
+- Salário líquido: R$ 2.103,02, recebimento dia 30.
+- Auxílio-alimentação: R$ 750,84.
+- Auxílio-refeição: R$ 594,32.
+- Auxílio-transporte: R$ 318,92.
+- Cartão: melhor data para compra dia 3, fechamento dia 2 e vencimento dia 9.
+- Despesas fixas iniciais: telefone R$ 61,00; energia R$ 240,00; internet R$ 109,99; seguro do carro R$ 195,00; médico R$ 409,90 com 9 parcelas restantes.
+- A origem e a forma de pagamento das despesas fixas iniciais foram deixadas como “A definir”. Defina esses dados ao cadastrar novas despesas ou antes de marcar as contas como pagas.
+
+IMPORTANTE SOBRE O CARTÃO
+A melhor data para compra é uma referência editável, separada dos dias de fechamento e vencimento. O cálculo estimado da fatura usa a data da compra e o fechamento. A administradora pode aplicar regras próprias; confira sempre a fatura oficial do banco. O app não acessa automaticamente bancos ou cartões.
+
+ARMAZENAMENTO E BACKUP
+Os lançamentos permanecem no armazenamento local do navegador. Faça backup periodicamente em Dados > Baixar backup completo. A restauração substitui os dados atuais. Oculte o salário quando quiser evitar que o valor apareça na tela; isso não altera os dados salvos.
+
+ATUALIZAÇÃO NO GITHUB PAGES
+1. Extraia o ZIP.
+2. Envie os arquivos e pastas que estão dentro de meu_controle_financeiro para a raiz do repositório, substituindo os arquivos antigos.
+3. Clique em Commit changes e aguarde o GitHub Pages publicar.
+4. No iPhone, feche o app completamente e abra novamente. O cache do navegador é renovado a cada atualização do aplicativo.
+
+O GitHub hospeda apenas os arquivos do aplicativo, não os lançamentos financeiros.
+
+
+Atualização v8: controles de origem por categoria (salário ou benefício elegível), benefícios separados de contas bancárias, edição de despesas fixas somente enquanto não houver pagamentos, e ícone de olho para ocultar o saldo estimado. Pagamentos já realizados não podem ser editados.
+
+
+ATUALIZAÇÃO v15
+- Padronização dos rótulos de saldo e do indicador de gasto mensal até o fechamento.
+- Ícones para ocultar/exibir o salário, o saldo estimado e os saldos das contas.
+- Opção Editar destacada em negrito.
+- Cadastro de vários cartões com nome, bandeira, limite, melhor data de compra, fechamento e vencimento.
+- Seleção do cartão utilizado ao registrar compras no crédito; o histórico mantém o cartão associado.
+- Bandeiras disponíveis: Visa, Mastercard, Elo, American Express, Hipercard e Outra.
+
+Para testar a versão local, extraia todo o ZIP para uma pasta antes de abrir index.html. Não abra o HTML dentro da visualização do ZIP. Faça backup antes de substituir os arquivos no GitHub Pages.
+
+
+ATUALIZAÇÃO v24 (melhorias 21 a 24)
+- O botão de salvar uma despesa é bloqueado imediatamente após o primeiro clique, com indicação “Salvando…”, para evitar lançamentos duplicados por cliques repetidos.
+- Os valores do gráfico “Evolução e previsão mensal” têm espaço maior e não devem ser cortados; a área permite rolagem horizontal.
+- Os campos monetários aceitam valores no padrão brasileiro, como 2.000,00 e 150,75, e formatam o valor ao sair do campo.
+- O painel diferencia “Saldo projetado” (valor calculado) de “Saldo disponível” (valor informado).
+
+A proteção contra cliques repetidos foi aplicada ao formulário “Registrar gasto”. Ela não remove duplicidades que já existam no histórico. Revise os lançamentos antigos manualmente antes de excluir qualquer um.
+
+
+ATUALIZAÇÃO v31
+- Saldo disponível em destaque e saldo projetado abaixo.
+- Resumo mensal separado entre gastos realizados e compromissos previstos.
+- Despesas fixas pendentes entram na projeção; ao marcar como pagas, passam para os lançamentos realizados sem duplicação.
+- Duração de despesas fixas de 1 a 12 meses, além de 18, 24, 36 e 48 meses. Parcelamentos no cartão também aceitam até 48 vezes.
+- Gráfico mensal sem o rótulo “prev.” e com mais espaço para os valores.
+- Conta bancária principal obrigatória para pagamentos fora do cartão. A conta principal só pode ser removida depois de definir outra como principal.
+- Cartão de crédito opcional; quando cadastrado, há um cartão principal. Para remover o principal, defina outro antes. Cartões com compras vinculadas são mantidos para preservar o histórico.
+- Campo opcional de limite diário de transporte, com estimativa para 22 dias.
+- Importação assistida de CSV e Excel, com associação de colunas, prévia e verificação de duplicidades. A leitura de Excel pode exigir internet para carregar o leitor; CSV funciona offline.
+- A importação baixa um backup antes de incluir os registros.
+
+
+ATUALIZAÇÃO v36 (melhorias 32 a 36)
+- Removida a linha de limite diário e estimativa de 22 dias do cartão-resumo do auxílio-transporte. O campo de limite diário continua disponível nas configurações.
+- Indicadores de gastos realizados, compromissos previstos e fatura do mês organizados em três colunas em telas maiores, com adaptação para telas estreitas.
+- Saldo disponível consolidado pela soma dos saldos atuais das contas cadastradas; a seção “Minhas contas” continua exibindo cada saldo individual, com controle de ocultar/exibir.
+- Benefícios renomeados para “Saldo disponível · Cartão alimentação”, “Saldo disponível · Cartão refeição” e “Saldo disponível · Cartão transporte”.
+- Removidas as expressões auxiliares “cálculo local”, “fatura por vencimento”, “mês selecionado”, “próximas parcelas” e “realizado e contas previstas”.
+- O saldo projetado considera o saldo consolidado, a fatura prevista para o mês e as despesas fixas ainda pendentes. Despesas pagas fora do cartão já estão refletidas no saldo individual das contas e não são descontadas novamente.
+
+Observação: quando ainda não houver contas bancárias cadastradas, o painel mantém o valor de referência configurado em “Saldo” como alternativa. Ao cadastrar contas, passa a usar a soma dos saldos delas. Faça backup antes de substituir a versão anterior.
+
+
+ATUALIZAÇÃO v37
+- O campo “Saldo disponível total” em Renda e benefícios passou a ser somente leitura e é preenchido automaticamente pela soma dos saldos atuais das contas cadastradas.
+- Em Minhas contas, é possível cadastrar uma conta bancária ou dinheiro em espécie. O dinheiro em espécie participa do saldo consolidado como qualquer outra conta financeira.
+- O saldo total e o painel são atualizados ao adicionar ou excluir uma conta, sem somar benefícios como dinheiro bancário.
+- Contas antigas sem tipo definido continuam sendo tratadas como contas bancárias.
